@@ -393,6 +393,7 @@ export default function App() {
             emotions: tradeData.emotions || [],
             notes: tradeData.notes || '',
             images: tradeData.images || [],
+            strategy_id: tradeData.strategy_id || null,
             created_at: new Date().toISOString(),
             user_id: session.user.id
         }
